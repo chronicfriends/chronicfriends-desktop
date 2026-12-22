@@ -364,7 +364,7 @@ function cfManualPatient() {
           tr('Switching the journal reminder off never silences your medication alarms: those are a different switch.'),
           /* CICLO 1.0.8i §4 — CFCkRem.due() answers nothing while the app's own
              Notifications switch is off: no chime, no prompt, even with the app
-             open (checkinreminder.jsx). CICLO 1.0.8j §1 (Gerhard, 19 Oct: the
+             open (checkinreminder.jsx). CICLO 1.0.8j §1 (the founder, 19 Oct: the
              medication alarms keep ringing with the app open) — the step says the
              three true things, rewritten in its slot of i18nmanual2026aq: the
              journal silent even with the app open · ring/ringConfirm/ringSummary
@@ -951,7 +951,7 @@ function cfManualPatient() {
         body: tr('Settings gathers your <strong>profile and avatar</strong>, your <strong>health details</strong>, your <strong>membership</strong>, language, notifications, privacy controls and help — all behind your avatar. Choose how you appear: upload a photo, pick a colour with your initials, or keep the default portrait.'),
         problem: tr('An app that manages your health needs to bend to you, not the other way around. One clear place to control how the app looks, speaks and behaves keeps you in charge.') },
 
-      /* AUDIT1 §16 (Gerhard, 5 Nov · M53) — the unticked box of «Create account» (and of the age
+      /* AUDIT1 §16 (the founder, 5 Nov · M53) — the unticked box of «Create account» (and of the age
          question with Apple / Google) and the Settings switch; the title and the <strong> are the
          switch's own label (i18naudit1c). No shot. */
       { title: tr('Tips & review requests by email'),

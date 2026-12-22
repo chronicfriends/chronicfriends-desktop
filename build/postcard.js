@@ -3,7 +3,7 @@
    (Phase 4 extraction). The Community wall, the doctors' panel and the
    Tools room (lifetools.jsx) all render this component, so a change
    here reaches the three at once.
-   CICLO 1.0.8h (18 Oct 2026, MURO1 — Gerhard: «que se vea más así de
+   CICLO 1.0.8h (18 Oct 2026, MURO1 — the founder: «que se vea más así de
    este estilo Facebook» → «Me gusta así»): a post is a full-width white
    block on the wall, no rounded card — the wall separates posts with a
    band. Top to bottom: avatar · name · «Add» (only when a friendship can

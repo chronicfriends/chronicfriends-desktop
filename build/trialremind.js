@@ -3,7 +3,7 @@
 
    The paywall promises, in writing, on the «Day 28» row of the trial
    timeline: «We remind you before any charge». Nothing ever scheduled
-   it. Decided by Gerhard, 24 Aug 2026: the notice is really scheduled —
+   it. Decided by the founder, 24 Aug 2026: the notice is really scheduled —
    the promise stays, it is not removed.
 
    🔴 THERE ARE TWO 30-DAY CLOCKS AND ONLY ONE OF THEM ENDS IN A CHARGE:

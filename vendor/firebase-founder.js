@@ -2,7 +2,7 @@
    Capa persistente (webapp/vendor/): sobrevive a los reexports de Claude
    Design, igual que cf-identity.js, firebase-friends.js o firebase-directory.js.
 
-   QUÉ RESUELVE (decisión de Gerhard, 20 ago 2026): el regalo de 14 meses no es
+   QUÉ RESUELVE (decisión del fundador, 20 ago 2026): el regalo de 14 meses no es
    para «quien entre antes de tal fecha», es para las 500 PRIMERAS CUENTAS. Eso
    es un contador, y un contador no cabe en una constante del build: dos móviles
    que se instalan el mismo minuto no pueden decidir cada uno por su cuenta si
@@ -136,7 +136,7 @@
        tiene el id local 'pat:<correo>', que no casa con el uid de la caché: para ella
        NO es pionero y pinta las etiquetas del plan gratuito. Sin este aviso nadie la
        repintaba — la nube llega después diciendo lo mismo y publicar() calla. Lo vio
-       Gerhard (pionero nº 3): las etiquetas solo se iban pasando por Ajustes.
+       El fundador (pionero nº 3): las etiquetas solo se iban pasando por Ajustes.
        Prueba: tools/tests/pion1-portada-harness.mjs (control con la capa de antes). */
     avisar();
 

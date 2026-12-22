@@ -4,7 +4,7 @@
 
    QUÉ RESUELVE: hoy cualquiera podría abrir un chat con cualquiera. A partir
    de aquí hace falta PERMISO PREVIO — pedir amistad, y que la otra persona
-   acepte. Decisiones de Gerhard (19 ago 2026):
+   acepte. Decisiones del fundador (19 ago 2026):
      • RECHAZO SILENCIOSO: a quien rechaza no se le avisa a nadie, y el
        rechazado NO puede volver a pedirlo (lo impiden las reglas: el doc
        'rejected' se queda y bloquea el create).
@@ -102,7 +102,7 @@
     var r = reqsMap();
     if (r['in'][other]) return 'received';
     /* si me rechazaron, el remitente sigue viendo «enviada»: nunca se le
-       cuenta el rechazo (decisión de Gerhard) y las reglas ya le impiden
+       cuenta el rechazo (decisión del fundador) y las reglas ya le impiden
        repetir la petición. */
     if (r.out[other]) return 'sent';
     return 'none';

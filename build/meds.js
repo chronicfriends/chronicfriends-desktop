@@ -46,7 +46,7 @@ let sd=m.stockDate;if(!sd){const t=/^m(\d{12,})$/.exec(m.id);if(t){const d=new D
 sd=key;/* MED8: the schedule in force THAT day (medstate cfMedDayTimes) — a
          later time change must not deduct more or fewer pills than the
          patient actually had scheduled. Stock rule itself is unchanged. */const dayTimes=cfMedDayTimes(m,key,taken,today);const takenN=dayTimes.filter(t=>cfDoseStatus(taken[`${key}|${m.id}|${t}`])==='taken').length;const skipN=dayTimes.filter(t=>cfDoseStatus(taken[`${key}|${m.id}|${t}`])==='skipped').length;if(m.period==='day'){/* doses marked "taken" were already deducted at tap time; skipped pills stay in the box */const auto=Math.max(0,dayTimes.length-takenN-skipN);stock=Math.max(0,stock-auto*units);}else{/* weekly / fortnightly: one dose per interval */if(takenN>0)acc=0;else{acc+=1/interval;if(acc>=1){acc-=1;if(skipN===0)stock=Math.max(0,stock-units);}}}}acc=Math.round(acc*1e6)/1e6;if(sd!==m.stockDate||stock!==m.stock||acc!==(Number(m.acc)||0)){changed=true;return{...m,stock,acc,stockDate:sd};}return m;});return{meds:out,changed};}/* persistence *//* the lively demo medication list belongs to the DEMO account only — a real
-   account (new or returning) starts from the catalogue, all deactivated. */function medsDemo(){try{return!!(window.cfDemoAccount&&cfDemoAccount());}catch(e){return false;}}/* TRAD-AUDIT1A D2 (8 Nov 2026, Gerhard) — the catalogue hides only the SAME
+   account (new or returning) starts from the catalogue, all deactivated. */function medsDemo(){try{return!!(window.cfDemoAccount&&cfDemoAccount());}catch(e){return false;}}/* TRAD-AUDIT1A D2 (8 Nov 2026, the founder) — the catalogue hides only the SAME
    medicine: the same entry, or the same name AND the same form. The names of
    a medicine are its whole name, the part before the parenthesis and each
    name inside it («Adalimumab (Humira)» → adalimumab humira · adalimumab ·
@@ -246,7 +246,7 @@ const keyFor=(medId,time)=>`${tk}|${medId}|${time}`;/* build today's dose instan
      function that already translates it on every label. What the person types is saved
      exactly as typed; a field nobody touched saves the record's own value (the
      catalogue's «1 tablet»), so opening and saving never rewrites a medicine.
-     TRAD-AUDIT1A D1 (8 Nov 2026, Gerhard) — «Add medication» BY HAND writes no dose:
+     TRAD-AUDIT1A D1 (8 Nov 2026, the founder) — «Add medication» BY HAND writes no dose:
      the field starts EMPTY with the example in grey («e.g. 1 tablet», in the person's
      language, following the type), and changing the type or switching «The dose
      changes each time» off never writes one. An empty dose is saved empty and reads
@@ -254,7 +254,7 @@ const keyFor=(medId,time)=>`${tk}|${medId}|${time}`;/* build today's dose instan
      meal). On → the dose field empties and reads 'as prescribed', exactly
      like a JIA activation, and every logged dose can carry the real
      amount. Off → the field goes back to a normal fixed dose. */const[varDose,setVarDose]=useMS(!!(med&&med.varDose));/* MED17 — undefined = never answered (nothing highlighted); null = the
-     patient chose "Not specified". Both save as no side at all. */const[eye,setEye]=useMS(()=>med&&'eye'in med?med.eye:undefined);/* MED16 — the same treatment editor, reachable after the fact */const[taperOpen,setTaperOpen]=useMS(false);/* MED16 — and while ADDING a medication (Gerhard, 28 Oct 2026: the switch
+     patient chose "Not specified". Both save as no side at all. */const[eye,setEye]=useMS(()=>med&&'eye'in med?med.eye:undefined);/* MED16 — the same treatment editor, reachable after the fact */const[taperOpen,setTaperOpen]=useMS(false);/* MED16 — and while ADDING a medication (the founder, 28 Oct 2026: the switch
      must be there when the medication is created, not only afterwards). The
      form only HOLDS the plan; it is written together with the medication
      when «Add medication» is tapped, the way the catalogue writes one

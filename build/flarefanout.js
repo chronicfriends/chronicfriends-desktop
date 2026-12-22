@@ -16,7 +16,7 @@
    Mood / Bristol / notes / voice have no journal source — never written.
    The writer NEVER toggles Flare mode itself.
 
-   Safety rules (defaults D-P4, flagged for Gerhard in the report):
+   Safety rules (defaults D-P4, flagged for the founder in the report):
    S1 Writes ONLY while a flare episode is ACTIVE, and only TODAY.
       cfFlareDays() counts any day with quick-logs as a cyan flare day —
       so writing outside an active flare would wrongly mark days cyan.

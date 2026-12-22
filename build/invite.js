@@ -4,7 +4,7 @@
    Friends (FriendsOnlineGrid, screens.jsx — the Chronic Friends tab only,
    never Best Chronic Friends).
 
-   Gerhard: «Carlos uses the app and wants to invite Antonio, who he has on
+   The founder: «Carlos uses the app and wants to invite Antonio, who he has on
    WhatsApp or in his contacts: Carlos taps the link in Community and sends
    him the Chronic Friends landing page.» One quiet link opens a sheet that
    shows the message EXACTLY as it will leave, then:

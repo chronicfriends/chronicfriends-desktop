@@ -38,7 +38,7 @@
      needed and left the question with whatever was over. In Italian
      («Come si è comportata oggi la tua pancia?») and in German that is a
      ridiculous column, and the app-wide overflow-wrap:break-word of
-     `.screen` (responsive.css) then split the word itself: Gerhard's
+     `.screen` (responsive.css) then split the word itself: the founder's
      iPhone read «Come si è comportat / a oggi la tua / pancia?». It
      matters twice over since 7 Sep: the condition pulse is the FIRST
      question of the evening flow, the first thing a patient reads every

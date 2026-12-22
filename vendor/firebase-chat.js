@@ -339,7 +339,7 @@
     stop();
     if (!active()) return;
     sync();
-    /* CHAT7 RETIRADO (23 ago 2026, decisión de Gerhard): la app no avisa de
+    /* CHAT7 RETIRADO (23 ago 2026, decisión del fundador): la app no avisa de
        mensajes nuevos, así que NO se pide ni se guarda el identificador de aviso
        del teléfono. Dato que no hace falta, dato que no se recoge. El puente
        (askNativeForToken/savePushToken/_recv) se conserva más abajo, sin usar,

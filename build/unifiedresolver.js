@@ -13,7 +13,7 @@
    R2 Grouping by module; the PRIMARY (first-selected) condition's
       module first, the rest by registry displayOrder (D3).
    R3 Dedup by canonicalKey — ONLY keys approved as 'shared-live'.
-      Candidate keys (C1–C4) are NEVER merged until Gerhard approves
+      Candidate keys (C1–C4) are NEVER merged until the founder approves
       (D8): both items stay, listed under config.candidates.
       Dedup applies to type 'question': the first occurrence in group
       order (= primary module's copy, §13.2) renders; later ones are

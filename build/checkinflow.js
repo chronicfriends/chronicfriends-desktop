@@ -1,6 +1,6 @@
 (function(){/* ===================================================================
    THE DAILY CHECK-IN FLOW (checkinflow.jsx) — THE JOURNAL'S OWN
-   SCREENS, GROUPED. Decided by Gerhard, 8 Sep 2026
+   SCREENS, GROUPED. Decided by the founder, 8 Sep 2026
    (PROMPTCDrecorridonuevo). Replaces the one-question-per-screen route
    of 7 Sep, which was right about the tap and wrong about the count:
    26 to 39 screens is too many, and a question drawn by this file
@@ -14,7 +14,7 @@
 
    THE RULES OF THE SCREEN (non-negotiable):
      1. One TAP answers. The screen NEVER moves on by itself: the foot
-        button is the only way forward (Gerhard, 16 Sep 2026 — TAP20).
+        button is the only way forward (the founder, 16 Sep 2026 — TAP20).
         No timer for any kind of screen: maps, multi-select and
         single-tap screens all wait for the foot button, and that
         button always says «Next» (rule 4).
@@ -30,7 +30,7 @@
         pain comment and the four tracker notes) are on the screen of
         their group and stay silent until tapped.
      4. The foot pill ALWAYS reads «Next», and it is always visible
-        (Gerhard, 17 Sep 2026 — TAP22): moving on without answering IS
+        (the founder, 17 Sep 2026 — TAP22): moving on without answering IS
         allowed and saves nothing new — the record keeps only what was
         touched (TAP20). «Skip» said the opposite of what the tap did
         on a screen whose answers HAD been written, so people stopped
@@ -161,7 +161,7 @@ return S;}
 function ckfScreenAnswered(scr,rec){if(!scr)return true;
 if(scr.kind==='map')return ckfMapLoggedToday(scr.mapKind)>0;
 return(scr.items||[]).every(it=>ckfRowAnswered(it,rec));}
-/* TAP20 (Gerhard, 16 Sep 2026): NOTHING auto-advances any more. The
+/* TAP20 (the founder, 16 Sep 2026): NOTHING auto-advances any more. The
    function and its window export stay so nobody who calls it breaks. */
 function ckfScreenAuto(scr,rec){return false;}
 /* ---------- the body of a screen: the Journal tab's own cards ---------- */
@@ -252,7 +252,7 @@ const next=()=>{const n=list[idx+1];if(n)setCurId(n.id);else finish();};
 const back=()=>{if(idx>0)setCurId(list[idx-1].id);};
 const update=patch=>{const saved=ckfSave(day,patch);setRec(saved||{...rec,...patch});setStore(ckfStore());};
 const carry=()=>{if(scr&&scr.mapKind)ckfMapCarry(scr.mapKind);next();};
-/* TAP20 (Gerhard, 16 Sep 2026): the screen never moves on by itself; only
+/* TAP20 (the founder, 16 Sep 2026): the screen never moves on by itself; only
    the foot button. */
 const openJournal=()=>{try{window.dispatchEvent(new CustomEvent('cf-nav-tab',{detail:'schedule'}));}catch(e){}
 try{window.dispatchEvent(new CustomEvent('cf-journal-open-day',{detail:day}));}catch(e){}onClose();};

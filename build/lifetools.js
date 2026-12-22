@@ -19,7 +19,7 @@
    four tool families and the Seven Mirrors, and they are NAMES OF
    TOPICS — never advice, never goals. They ride in the SAME `condTag`
    field as the community tags, so the posts system, CFPostCard and
-   moderation are untouched. ---------- */const LT_TAGS=['Awareness','Perspective','Ego','Identity','Compassion','Kindness','Friendship','Spirituality','Gratitude','Letting go','Boundaries','Purpose','Habits','Calmness'];/* CICLO 1.0.8i §2 (Gerhard: «que también se pueda añadir un tema nuevo si no
+   moderation are untouched. ---------- */const LT_TAGS=['Awareness','Perspective','Ego','Identity','Compassion','Kindness','Friendship','Spirituality','Gratitude','Letting go','Boundaries','Purpose','Habits','Calmness'];/* CICLO 1.0.8i §2 (the founder: «que también se pueda añadir un tema nuevo si no
    aparece en la lista») — a topic can also be WRITTEN: 2 to 30 characters,
    one line, trimmed, kept in `condTag` exactly as written (the cloud rule
    takes up to 60). A written topic is shown as written, never through tr();
@@ -35,7 +35,7 @@
    collection. Moderation (report / block / delete own) is inherited
    from those components. Deliberately NO share button and NO chat
    entry points — posts only.
-   CICLO 1.0.8h (Gerhard, 16 Oct: «todo lo mismo también aplicado en esa
+   CICLO 1.0.8h (the founder, 16 Oct: «todo lo mismo también aplicado en esa
    sala»): the room mounts the Community's own wall (postfeed.jsx ›
    CFPostWall, scope 'room') — the new card, the filter button with its
    own entry `room` of cf_feed_filter_v1, the box to write and «Create

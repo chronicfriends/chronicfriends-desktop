@@ -35,7 +35,7 @@
   };
   var PRODUCT_TO_PLAN = {};
   Object.keys(PLAN_MAP).forEach(function (k) { PRODUCT_TO_PLAN[PLAN_MAP[k].product] = k; });
-  /* Tarifa aprobada por Gerhard el 20 ago 2026 y ya aplicada en las dos tiendas.
+  /* Tarifa aprobada por el fundador el 20 ago 2026 y ya aplicada en las dos tiendas.
      Solo es el metadato que se guarda en cf_plan_v1: el precio que VE el usuario
      lo manda la tienda (priceByPlan/priceFor). Si se vuelve a cambiar la tarifa,
      este objeto hay que actualizarlo A LA VEZ o la ficha del plan miente. */

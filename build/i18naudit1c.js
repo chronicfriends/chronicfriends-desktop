@@ -1,9 +1,9 @@
 (function(){/* ===================================================================
-   i18naudit1c — the app strings of AUDIT1 Part C (8 Nov 2026, Gerhard's decisions of
+   i18naudit1c — the app strings of AUDIT1 Part C (8 Nov 2026, the founder's decisions of
    5 Nov) and TRAD-AUDIT1A Part E.
    · §14 the meds signal of the Flare Radar in words (no percentage)
    · §15 the web «Log out» sheet: the question, «Yes — …» / «No — …», what comes back,
-     what only lives on this computer (patient · doctor), Gerhard's tabs line (8 Nov),
+     what only lives on this computer (patient · doctor), the founder's tabs line (8 Nov),
      «Logging out…» and the three answers of the engine (unsynced · sign in again ·
      could not remove). de is register-neutral there: the doctors' doors use it too.
    · §16 the unticked box of «Create account» and the Settings switch.

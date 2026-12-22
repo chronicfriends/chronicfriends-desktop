@@ -2,7 +2,7 @@
    Capa persistente (webapp/vendor/): sobrevive a los reexports de Claude
    Design, igual que firebase-directory.js o firebase-friends.js.
 
-   QUÉ ES (idea de Gerhard, 21 ago 2026): el contador de pasos deja de ser un
+   QUÉ ES (idea del fundador, 21 ago 2026): el contador de pasos deja de ser un
    número muerto y pasa a ser un torneo — día, semana, mes y año — que se
    reinicia solo el 1 de enero. Decisiones suyas del 21 ago:
      · DOS listas, en pestañas: «Amigos» y «Global».
@@ -32,7 +32,7 @@
      ella la 1.0.7 diría «ahora mismo» junto a pasos viejos (el caso de Alex).
      Fila sin dataTs → sin hora. Auditoría del 26 sep, Historial CF [2560].
 
-   🔒 DE TU SALUD SALEN CUATRO NÚMEROS Y NADA MÁS (decisión de Gerhard, 22 ago
+   🔒 DE TU SALUD SALEN CUATRO NÚMEROS Y NADA MÁS (decisión del fundador, 22 ago
    2026, opción B). Hubo una versión que subía además el desglose DÍA A DÍA a un
    documento privado, para que cambiar de teléfono no pusiera el año a cero. Se
    quitó a propósito: la política de privacidad promete que las lecturas de
@@ -183,7 +183,7 @@
        2. Sin un solo día con dato se devuelve null, y un periodo sin ningún día
           queda `undefined` en vez de 0. El consumidor (design/stepsboard.jsx:281)
           hace Number.isFinite(Number(mine[period])): con undefined da NaN y la
-          tira «Tus pasos» no se pinta — que es la instrucción de Gerhard del 25
+          tira «Tus pasos» no se pinta — que es la instrucción del fundador del 25
           ago («—», nunca 0) aplicada aquí abajo.
      ⚠️ Un 0 SÍ es legítimo cuando hay días en ese periodo y suman 0: ese cero
      lo ha andado la persona, no me lo he inventado yo. */
@@ -248,7 +248,7 @@
   /* GAM3 (25 sep 2026) — ¿DE CUÁNDO SON ESTOS NÚMEROS? updatedAt decía «cuándo
      se publicó», y sync() también corre cuando solo cambia el ESTADO de Salud
      (al volver a la app el móvil reenvía el estado): se republicaban los pasos
-     VIEJOS con la hora NUEVA. Alex vio a las 22:46 los 161 pasos que Gerhard
+     VIEJOS con la hora NUEVA. Alex vio a las 22:46 los 161 pasos que el fundador
      tenía a las 06:48. Ahora updatedAt es la hora en que el teléfono entregó
      datos por última vez (cf_healthsync_v1.lastDataTs, que escribe _data en
      healthsync.jsx); solo si no la hay, la de ahora. */
@@ -294,7 +294,7 @@
       var av = (p && p.avatar) ? String(p.avatar).slice(0, 512) : null;
       if (av) doc.avatar = av;
       /* 🔒 Aquí NO se sube nada más. El desglose por días se queda en el
-         teléfono: ver la cabecera (decisión de Gerhard del 22 ago 2026). */
+         teléfono: ver la cabecera (decisión del fundador del 22 ago 2026). */
       return ST().colSet(COL, me, doc, { overwrite: true }).then(function (r) {
         try { window.dispatchEvent(new CustomEvent('cf-steps-board')); } catch (e) {}
         return r;

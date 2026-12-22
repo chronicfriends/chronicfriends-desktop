@@ -259,7 +259,7 @@
       .then(function (ok) { return ok === true; }, function () { return false; });
   }
 
-  /* AUDIT1 §15 (8 nov 2026 · decisión 10 de Gerhard del 5 nov · M18) — «Yes — log out and remove my data
+  /* AUDIT1 §15 (8 nov 2026 · decisión 10 del fundador del 5 nov · M18) — «Yes — log out and remove my data
      from this computer». Lo pregunta la hoja de «Log out» de Claude Design SOLO en la web (en el móvil no
      sale) y lo llama CFAuthFB.logoutFull({ wipeDevice: true }), que devuelve una promesa:
        · { ok: false, reason: 'unsynced' } → queda algo de esta cuenta que la nube aún no tiene, o no se puede
@@ -462,7 +462,7 @@
   /* ---- DEL3 (2 nov 2026) — HOJA PROPIA para la contraseña al borrar la cuenta ----------
      Antes era window.prompt, el único de la app. En el móvil lo dibuja react-native-webview
      SIN campo oculto (RNCWebViewImpl.m:1250: las letras a la vista) y con solo Aceptar/Cancelar:
-     quien no recordaba la contraseña no tenía salida (Gerhard en el iPhone, 31 oct, Historial
+     quien no recordaba la contraseña no tenía salida (el fundador en el iPhone, 31 oct, Historial
      CF [3991]; Apple 5.1.1(v) y RGPD art. 17). Ahora: campo OCULTO con el ojo de ver/ocultar, el
      error se queda en la hoja para volver a probar, y «¿Olvidaste la contraseña?» manda el correo
      de Firebase para crear una nueva; la hoja sigue abierta para escribirla al volver.

@@ -11,7 +11,7 @@
    another module, webapp/vendor/cf-profile-share.js (outside this tree),
    under its own permission — the «Show my details on my profile» switch
    in Settings › Privacy & Data, born OFF — and the security rules accept
-   those four since 31 Aug 2026, by Gerhard's express decision. This
+   those four since 31 Aug 2026, by the founder's express decision. This
    header used to say the rules take EXACTLY our four and that the care
    country therefore «can never be published»: that is no longer true.
    Nobody may «restore» this whitelist into the server rules believing it

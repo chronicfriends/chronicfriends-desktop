@@ -5,7 +5,7 @@
    QUÉ RESUELVE: hasta hoy no había forma de llegar a nadie. La pestaña
    «Chronic Friends» leía el localStorage del propio teléfono, así que estaba
    VACÍA en cualquier móvil real, y a una persona solo se le podía pedir
-   amistad si antes había publicado algo. Decisión de Gerhard del 20 ago 2026:
+   amistad si antes había publicado algo. Decisión del fundador del 20 ago 2026:
    se puede BUSCAR por nombre y pedir amistad sin haber visto nada suyo. Esto
    cambia la decisión que había tomado el 19 de agosto.
 
@@ -211,7 +211,7 @@
      punto verde. ONLINE_MS es MAYOR que LATIDO_MS a proposito: si fueran
      iguales, la ficha parpadearia entre «en linea» y «desconectado» solo por
      el retardo de la red. */
-  /* 26 sep 2026 (decision de Gerhard tras la auditoria, Historial CF [2560]):
+  /* 26 sep 2026 (decision del fundador tras la auditoria, Historial CF [2560]):
      de 5/12 min a 1/3 min. Con 12 min, «En linea ahora» en la hoja de «Juntos»
      queria decir «uso la app hace un rato», y una invitacion a alguien que ya la
      habia cerrado caducaba sin que la viese. */
@@ -377,7 +377,7 @@
   }
 
   /* ── la LISTA COMPLETA (build 1.0.3) ────────────────────────────────────
-     Decisión de Gerhard del 29 ago 2026: la pestaña «Chronic Friends» enseña
+     Decisión del fundador del 29 ago 2026: la pestaña «Chronic Friends» enseña
      a TODAS las personas con cuenta verificada, estén conectadas o no. Hasta
      hoy no se veía a nadie hasta escribir 2 letras, y con el directorio casi
      vacío la pantalla parecía rota. Esto es el censo; `search` sigue siendo
@@ -424,7 +424,7 @@
   }
 
   /* ── ¿ESE NOMBRE ESTÁ COGIDO? (build 1.0.3) ─────────────────────────────
-     Decisión de Gerhard del 29 ago 2026: dos personas no pueden llamarse
+     Decisión del fundador del 29 ago 2026: dos personas no pueden llamarse
      igual. Se compara por `nameFold`, o sea SIN mayúsculas y SIN acentos: si
      «José» está cogido, «jose» también lo está. Es lo que se quiere — el
      objetivo es que no haya dos personas indistinguibles en la lista.

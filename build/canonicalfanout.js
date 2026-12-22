@@ -1,7 +1,7 @@
 (function(){/* ===================================================================
    CANONICAL FAN-OUT — the approved C1–C4 merges (data level ONLY)
    -------------------------------------------------------------------
-   Gerhard approved merging the four candidate canonicalKeys
+   The founder approved merging the four candidate canonicalKeys
    (docs/tracker-mapping.md §2.2). One measure, every original path:
 
    C1 mood.tone   core.mindset ⇄ mind.mdWeather ⇄ flare mood (1–5)

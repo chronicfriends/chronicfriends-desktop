@@ -1,5 +1,5 @@
 (function(){/* ===================================================================
-   THE EVENING FLOW, ROW BY ROW (checkinflowrows.jsx) — Gerhard,
+   THE EVENING FLOW, ROW BY ROW (checkinflowrows.jsx) — the founder,
    8 Sep 2026 (PROMPTCDrecorridonuevo).
    -------------------------------------------------------------------
    The flow used to draw its own full-screen question (one per screen,

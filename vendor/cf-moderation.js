@@ -34,7 +34,7 @@
    NUNCA sale del móvil) · H4 (lo de un chat se mira PRIMERO) · H5 (otra pestaña u otro móvil ya lo bloqueó) · H6 (clip
    sin medio emoji) · H7 (sesión de nube de otra persona → no se sube la cola) · H2-D (la cola se manda toda a la vez).
    Marcas «REVISOR» en cada cambio. Partida: md5 f4204ca4. */
-/* 7 nov 2026 · H2-A (decisión de Gerhard: «A»). Una denuncia «en vuelo» (sin red, add() no contesta) solo vivía en la
+/* 7 nov 2026 · H2-A (decisión del fundador: «A»). Una denuncia «en vuelo» (sin red, add() no contesta) solo vivía en la
    caché del SDK: sin IndexedDB (el iPhone la pierde al volver de segundo plano, [3718]) moría al cerrar la app
    (b2-cola.mjs D y E). Ahora TODA denuncia —bloqueo, hoja «Report» y reintentos de la cola— se guarda en la cola ANTES
    de mandarla, con una marca _q (solo local: nunca sube), y sale de la cola cuando la nube contesta ok. Lo que esta

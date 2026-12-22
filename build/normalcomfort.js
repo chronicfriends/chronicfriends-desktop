@@ -11,10 +11,10 @@
    (coop.jsx) knows a ritual lives here and not in Flare Mode's room. */function ncRitual(id){return id&&NC_MENU.find(m=>m.id===id)||null;}/* ---------- the room ---------- */function NormalComfortSheet({onClose,initialTool}){useT();/* null = menu, else NC_MENU entry. CICLO 1.0.7b — `initialTool` is the
      ritual an accepted invitation («Join») or «Go there» opens: the room
      starts ON it, without passing through openView, so it spends no free
-     session — the invitation is the entry. */const[view,setView]=useNCS(()=>ncRitual(initialTool));const[limit,setLimit]=useNCS(false);/* 6 Oct 2026 (Gerhard) — Zen Music is the FIRST door of the room: on its
+     session — the invitation is the entry. */const[view,setView]=useNCS(()=>ncRitual(initialTool));const[limit,setLimit]=useNCS(false);/* 6 Oct 2026 (the founder) — Zen Music is the FIRST door of the room: on its
      own right under the intro, above Favorites and Tools, and not repeated
      further down (Kits) nor in Favorites. It is still a kit in NC_MENU, so
-     «Together», its star and the «Kit» line inside do not change. */const topId='zenmusic';const topItem=NC_MENU.find(m=>m.id===topId);const favs=window.useFavs?useFavs():null;const favItems=favs?favs.list('comfort').map(id=>NC_MENU.find(m=>m.id===id)).filter(m=>m&&m.id!==topId):[];useNCE(()=>{/* stop any held audio when leaving a view */return()=>{if(NC_AC){try{NC_AC.master.gain.setTargetAtTime(0.16,NC_AC.ctx.currentTime,0.1);}catch(e){}}};},[view]);/* 6 Oct 2026 (Gerhard) — every screen of the room starts at the TOP.
+     «Together», its star and the «Kit» line inside do not change. */const topId='zenmusic';const topItem=NC_MENU.find(m=>m.id===topId);const favs=window.useFavs?useFavs():null;const favItems=favs?favs.list('comfort').map(id=>NC_MENU.find(m=>m.id===id)).filter(m=>m&&m.id!==topId):[];useNCE(()=>{/* stop any held audio when leaving a view */return()=>{if(NC_AC){try{NC_AC.master.gain.setTargetAtTime(0.16,NC_AC.ctx.currentTime,0.1);}catch(e){}}};},[view]);/* 6 Oct 2026 (the founder) — every screen of the room starts at the TOP.
      .nc-body is ONE scrolling element shared by the menu and every ritual,
      so a ritual opened from low in the list inherited the menu's scroll:
      Zen Music opened on its Credits, the four pieces out of sight above.

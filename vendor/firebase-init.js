@@ -309,7 +309,7 @@
   } catch (e) {}
 
   /* 🌍 EML4 (2 oct 2026) — EL IDIOMA DE LA APP, A LA NUBE.
-     Gerhard: «si se puede descubrir qué idioma usa el usuario en la app, hay que enviarle los
+     The founder: «si se puede descubrir qué idioma usa el usuario en la app, hay que enviarle los
      emails en el idioma correspondiente». El motor de correos (functions/mail-seq.js) no podía
      saberlo: el idioma vive en el teléfono (I18n.lang / localStorage cf_lang) y a todos les
      llegaba en inglés. Se guarda en users/{uid}/private/lang = { lang, updatedAt }: privado (solo

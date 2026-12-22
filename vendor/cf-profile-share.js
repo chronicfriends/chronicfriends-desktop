@@ -9,7 +9,7 @@
    La causa de raíz no era ese relleno, era que esos datos NUNCA salían del móvil
    de su dueño — así que no había ninguna verdad que enseñar en su lugar.
 
-   Decisión de Gerhard del 31 ago 2026: publicarlos. Este módulo los publica.
+   Decisión del fundador del 31 ago 2026: publicarlos. Este módulo los publica.
 
    DÓNDE, Y POR QUÉ NO EN EL DIRECTORIO
    ------------------------------------

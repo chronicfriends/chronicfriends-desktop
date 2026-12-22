@@ -1,5 +1,5 @@
 (function(){/* ===================================================================
-   i18npol37 — POL37 (9 Nov 2026, Claude Code's brief; Gerhard's «aviso en la app» of 8 Nov).
+   i18npol37 — POL37 (9 Nov 2026, Claude Code's brief; the founder's «aviso en la app» of 8 Nov).
    · Part C: the notice «We’ve updated our Privacy Policy» (privacypolicy.jsx › CFPolicyNotice) —
      its title, its sentence and «Read the policy» («OK» is the app's own key, reused). The app's
      register in each language (es/ca/it/pt tu · fr vous · de du · id kamu · tr sen · ru вы).

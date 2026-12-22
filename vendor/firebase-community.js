@@ -350,7 +350,7 @@
   /* LIKE1 (29 sep 2026): foto de (contador, ¿era mío?) en el momento del toque.
      El batch sube el contador del post ANTES de que mi doc de like llegue por el
      grupo: en ese hueco «contador (ya con mi +1) − mi like (aún no confirmado)»
-     sumaba a los demás mi propio like y el corazón contaba DOBLE (Gerhard, 28
+     sumaba a los demás mi propio like y el corazón contaba DOBLE (el fundador, 28
      sep: 1 → 2 → 1 → 3…). Mientras haya un toque pendiente se cuenta desde la foto. */
   var likeBase = {};
 

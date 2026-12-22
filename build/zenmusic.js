@@ -1,5 +1,5 @@
 (function(){/* ===================================================================
-   ZEN MUSIC (TOOL1 — Gerhard, 17-18 Sep 2026) — four long pieces
+   ZEN MUSIC (TOOL1 — the founder, 17-18 Sep 2026) — four long pieces
    inside the Meditation room (normalcomfort.jsx › NC_MENU › kits).
    -------------------------------------------------------------------
    The four pieces are real and they are NOT ours: YouTube works under

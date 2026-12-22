@@ -1,5 +1,5 @@
 (function(){/* ===================================================================
-   GAM1 — THE STEP TOURNAMENT (Gerhard, 21 Aug 2026) · stepsboard.jsx
+   GAM1 — THE STEP TOURNAMENT (the founder, 21 Aug 2026) · stepsboard.jsx
 
    The steps number is a door: this file is the window behind it. Two
    lists in tabs (Friends · Global) and four periods (Today · Week ·

@@ -9,7 +9,7 @@
    CommunityScreen) and the Tools room (lifetools.jsx › LtRoom) mount the
    SAME CFPostWall, each with its own entry of the saved filter.
 
-   Gerhard, 16 Oct: «que un usuario tenga la opción en un botón que ponga
+   The founder, 16 Oct: «que un usuario tenga la opción en un botón que ponga
    "todos" … o elegir solo la categoría … un usuario que tenga fibromialgia,
    no le interesa ver los posts de los usuarios con Crohn. Y también los
    idiomas … solo con un botón de filtro ya lo elige y se le queda guardado».
@@ -57,7 +57,7 @@
    (an iPhone, with the app's `html { zoom: 1.2 }`): the title steps down from
    18 px to 14, then the button (15 → 12.5 px, its sides 16 → 10), then the
    title again down to 12 — never two lines and never cut. Measured on the
-   real element, so it holds for any font the phone ends up using. */function pfFitHead(t,b){if(!t||!b)return;let fs=18,bf=15,bp=16;const set=()=>{t.style.fontSize=fs+'px';b.style.fontSize=bf+'px';b.style.paddingLeft=bp+'px';b.style.paddingRight=bp+'px';};const over=()=>t.scrollWidth>t.clientWidth+0.5;set();while(over()&&fs>14){fs-=0.5;set();}while(over()&&(bf>12.5||bp>10)){if(bf>12.5)bf-=0.5;if(bp>10)bp-=1;set();}while(over()&&fs>12){fs-=0.5;set();}}function CFPostComposer({scope='community',onClose,onPublished,pick}){useT();const api=cfPostPhotosApi();const mine=cfFeedMyConds();/* CICLO 1.0.8i §1 (Gerhard: «estas herramientas de vida son válidas para
+   real element, so it holds for any font the phone ends up using. */function pfFitHead(t,b){if(!t||!b)return;let fs=18,bf=15,bp=16;const set=()=>{t.style.fontSize=fs+'px';b.style.fontSize=bf+'px';b.style.paddingLeft=bp+'px';b.style.paddingRight=bp+'px';};const over=()=>t.scrollWidth>t.clientWidth+0.5;set();while(over()&&fs>14){fs-=0.5;set();}while(over()&&(bf>12.5||bp>10)){if(bf>12.5)bf-=0.5;if(bp>10)bp-=1;set();}while(over()&&fs>12){fs-=0.5;set();}}function CFPostComposer({scope='community',onClose,onPublished,pick}){useT();const api=cfPostPhotosApi();const mine=cfFeedMyConds();/* CICLO 1.0.8i §1 (the founder: «estas herramientas de vida son válidas para
      todas las personas del mundo») — the Tools room asks no «Where?»: its
      posts are always saved with cond 'all', the topic in condTag, the
      category 'Life Tools'. */const room=scope==='room';/* «Where?» is NOT marked: saying your condition in public is each person's

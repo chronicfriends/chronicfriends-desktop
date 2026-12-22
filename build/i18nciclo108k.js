@@ -5,7 +5,7 @@
          it no longer speaks of a birth date nobody is asked for.
      §3c the health-data consent inside «Your details» (onboarding.jsx):
          the one new line above the links and the box; the Catalan is
-         Gerhard's mockup, word for word. «Settings» as each language's
+         the founder's mockup, word for word. «Settings» as each language's
          Settings screen paints it (CF_DICT settings).
      §3f the Apple private-relay line of the Settings profile card;
          the Spanish is the brief's, word for word.

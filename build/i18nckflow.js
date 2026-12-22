@@ -3,7 +3,7 @@
    FLOW (checkinflow.jsx), of the onboarding screen that presents it
    (onboarding.jsx, step 4.5), and of the two places the evening
    reminder can be switched off (settings.jsx · the top of the
-   Journal tab).  Decided by Gerhard, 7 Sep 2026.
+   Journal tab).  Decided by the founder, 7 Sep 2026.
    Merge-if-missing (an existing translation always wins), English is
    the key, the other 15 languages inline.
 
@@ -30,7 +30,7 @@
       hi: 'कौन-से हिस्से भड़के हुए हैं?', id: 'Bagian mana yang sedang kambuh?', tr: 'Hangi bölgeler alevlenmede?',
       ru: 'Какие области в обострении?', vi: 'Những vùng nào đang bùng phát?', ar: 'ما المناطق التي تشتعل؟',
     },
-    /* the counter says what is LEFT (Gerhard, 7 Sep 2026): «Faltan 17», and
+    /* the counter says what is LEFT (the founder, 7 Sep 2026): «Faltan 17», and
        «Last question» instead of «1 to go» on the final screen. */
     '{n} to go': {
       es: 'Faltan {n}', ca: 'En falten {n}', fr: 'Encore {n}', de: 'Noch {n}', it: 'Ne restano {n}', pt: 'Faltam {n}',

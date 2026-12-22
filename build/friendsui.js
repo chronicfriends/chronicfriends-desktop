@@ -11,7 +11,7 @@
      CFFriends.canFriend(uid) · request/accept/reject/cancel/unfriend(uid)
      CFFriends.incoming() · list() · count() · subscribe(fn)
 
-   Friendship is asked for in TWO ways (Gerhard, 20 Aug 2026): from something
+   Friendship is asked for in TWO ways (the founder, 20 Aug 2026): from something
    a person published, or by searching their name in the Chronic Friends tab.
    The people directory is its own engine, window.CFDirectory (also outside
    design/): search(text) · list({cursor}) · isNameTaken(name) · findable() ·

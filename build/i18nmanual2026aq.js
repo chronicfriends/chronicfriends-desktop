@@ -3,7 +3,7 @@
    THE MANUAL SHIPS WITH THE APP CHANGE:
      • «One soft chime, fully private» gains a fourth step: with
        Notifications OFF the journal reminder is silent inside the app too
-       (checkinreminder.jsx › CFCkRem.due()). CICLO 1.0.8j §1 (Gerhard,
+       (checkinreminder.jsx › CFCkRem.due()). CICLO 1.0.8j §1 (the founder,
        19 Oct): the same step, rewritten IN ITS SLOT, says the three true
        things — the journal silent even with the app open · the medication
        alarms still ring with the app open · app closed: no alert at all. The <strong> is the word the

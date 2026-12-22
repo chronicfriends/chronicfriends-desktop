@@ -4,7 +4,7 @@
    the key, the other 15 languages inline.
 
      §4  'Check-In' — the big Home button. The word "Daily" is gone at
-         Gerhard's request, and because with the bell beside it the old
+         the founder's request, and because with the bell beside it the old
          label broke onto two lines on his iPhone. This is a NEW key, so
          all 16 languages are written from scratch and shortened the way
          each language really shortens it — never trimmed by eye. The old

@@ -9,14 +9,14 @@
    (title · body · problem), and the corrected sentence of «The daily
    check-in» (its whole body is the key).
 
-   🔴 AMENDED 16 Sep 2026 (TAP20, Gerhard): the two sentences that
+   🔴 AMENDED 16 Sep 2026 (TAP20, the founder): the two sentences that
    described the screen leaving by itself were rewritten in all 16
    languages, in these same two slots — the body («Ten to fifteen
    screens; when you are done with one, tap Next — nothing moves until
    you do») and the second step («Tap your answers, then Next — the
    screen waits for you»). Nothing else in this file moved.
 
-   🔴 AMENDED AGAIN 18 Sep 2026 (TAP22, Gerhard): the foot pill of the
+   🔴 AMENDED AGAIN 18 Sep 2026 (TAP22, the founder): the foot pill of the
    flow now always reads «Next», on the map screens too, so the body of
    «Your body map, in one tap» was rewritten in all 16 languages IN THIS
    SAME SLOT — «Next» without touching anything records nothing at all,

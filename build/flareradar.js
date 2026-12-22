@@ -33,7 +33,7 @@
    Each row below carries `flare` (their latest answer) and `badDays` (the
    length of that downward streak); cfDocPanel() applies the rule to seed
    demo patients AND to every real account on the device. *//* Demo radar patients were removed — the radar now scans ONLY real patient
-   accounts on this device (cfScanPatients), scored by the same engine. */const FR_PANEL=[];const FR_COLOR={urgent:'#ff5a4d',watch:'#ffc24a',stable:'#46e07e'};const FR_LABEL={urgent:'High',watch:'Elevated',stable:'Low'};/* RADAR1 (Gerhard, 11 Nov 2026) — a name and its category are read in WHOLE WORDS. `.screen`
+   accounts on this device (cfScanPatients), scored by the same engine. */const FR_PANEL=[];const FR_COLOR={urgent:'#ff5a4d',watch:'#ffc24a',stable:'#46e07e'};const FR_LABEL={urgent:'High',watch:'Elevated',stable:'Low'};/* RADAR1 (the founder, 11 Nov 2026) — a name and its category are read in WHOLE WORDS. `.screen`
    sets overflow-wrap:break-word for the whole app and it is inherited: once AUDIT1 §14 put a
    word (Driver · Watch · Helping / High · Elevated · Low) where a short number was, the word
    took the row and the name beside it was cut letter by letter («Se / nsi / bili / tat»).

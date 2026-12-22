@@ -2,7 +2,7 @@
    Capa persistente (webapp/vendor/): sobrevive a los reexports de Claude
    Design, igual que firebase-friends.js o firebase-steps-board.js.
 
-   QUÉ ES (decisión de Gerhard, 25 sep 2026, opción B + alcance «a»): hacer una
+   QUÉ ES (decisión del fundador, 25 sep 2026, opción B + alcance «a»): hacer una
    sala de Meditación o de Flare Mode A LA VEZ con un amigo, como COMPAÑÍA: cada
    uno hace la sala en su móvil y ve que el otro está ahí. Nada se sincroniza
    (ni la música ni la respiración): lo que se comparte es la presencia.

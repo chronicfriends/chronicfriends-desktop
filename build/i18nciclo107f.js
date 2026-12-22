@@ -1,6 +1,6 @@
 /* ===================================================================
    i18nciclo107f — the app strings of CICLO 1.0.7f (28 Sep 2026), the four
-   things Gerhard asked for after watching a new member use the app:
+   things the founder asked for after watching a new member use the app:
 
      §2 the flare areas follow the person's illness (checkinflow.jsx ·
         CKF_FLARE_GROUPS). Almost every area is a word the app ALREADY

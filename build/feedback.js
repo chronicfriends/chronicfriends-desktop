@@ -2,7 +2,7 @@
    feedback.jsx — CICLO 1.0.8b §10 «Help & feedback» + §17 «Emails about
    the app» (30 Sep 2026). Two rows of Settings.
 
-   §10 — Gerhard (29 Sep): «a feedback board where users can reach us by
+   §10 — the founder (29 Sep): «a feedback board where users can reach us by
    e-mail (info@chronicfriends.org): a question, an improvement, a problem
    — and we see it and solve it». One row in the main list of Settings,
    next to «User manual» / «About Us», opens CFFeedbackSheet: a sentence,

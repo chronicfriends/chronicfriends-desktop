@@ -7,10 +7,10 @@
    2. Compras: sustituye window.CFPurchases para que la web NUNCA simule
       una compra escribiendo cf_plan_v1 (eso regalaría Premium). Al pulsar
       comprar/restaurar sale el cartel «disponible en la app móvil»
-      (texto aprobado por Gerhard, 2 ago 2026). El Premium real comprado
+      (texto aprobado por el fundador, 2 ago 2026). El Premium real comprado
       en el móvil SÍ llega a la web vía firebase-sync (cf_plan_v1).
    3. Aviso en la pantalla de medicaciones: en el PC los recordatorios
-      solo suenan con la app abierta (texto aprobado por Gerhard).
+      solo suenan con la app abierta (texto aprobado por el fundador).
    4. Registra las traducciones de ambos carteles en CF_UI_MAP
       (16 idiomas, fusión solo-si-falta: lo existente siempre gana).
    5. Registra el service worker → PWA instalable («Instalar Chronic
@@ -142,7 +142,7 @@
     card.appendChild(icon); card.appendChild(body);
     /* Durante el ONBOARDING el paso de planes no tiene otra salida en web
        (la única puerta era comprar) → botón para seguir con el plan gratis.
-       Bug encontrado por Gerhard en la prueba real (2 ago noche). */
+       Bug encontrado por el fundador en la prueba real (2 ago noche). */
     var inOnboarding = false;
     try { inOnboarding = localStorage.getItem('cf_onboarded_v1') !== '1' && !!(window.CFAuth && CFAuth.setOnboarded); } catch (e) {}
     if (inOnboarding) {
@@ -210,7 +210,7 @@
   /* El onboarding aún enseña la frase con solo «Crohn y colitis»; la frase
      paraguas («fighting chronic diseases») ya viaja TRADUCIDA en el paquete
      → intercambio en caliente hasta que CD lo arregle en origen (detectado
-     por Gerhard el 2 ago probando la webapp). Idempotente: si la frase
+     por el fundador el 2 ago probando la webapp). Idempotente: si la frase
      vieja no está, no toca nada. */
   var OLD_DONATE = "Chronic Friends donates part of every subscription to research centres and hospitals fighting Crohn's disease and ulcerative colitis.";
   var NEW_DONATE = "Part of every subscription is donated to research centres and hospitals fighting chronic diseases.";
@@ -226,7 +226,7 @@
     }
   }
   /* ---------- UX20 (versión web): explicar el botón azul de rutina ----- */
-  /* Idea de Gerhard (2 ago): el Journal se rellena bien UNA vez; después el
+  /* Idea del fundador (2 ago): el Journal se rellena bien UNA vez; después el
      botón azul lo copia con un clic, y si la rutina sigue los consejos de
      la app, cada clic = otro buen día construido (Building good days).
      La tarjeta sale UNA sola vez, la primera vez que el usuario tiene el
@@ -240,7 +240,7 @@
     if (!t) return;
     /* Dispara en CUALQUIERA de los dos momentos (el freno es el mismo):
        a) nada más entrar en la app con el onboarding terminado — así forma
-          parte del onboarding, que es donde Gerhard la quiere (su cuenta
+          parte del onboarding, que es donde el fundador la quiere (su cuenta
           nueva no vio la tarjeta porque el banner azul aún no existía);
        b) primera vez que el banner azul aparece en el Journal (respaldo). */
     var onboarded = false, logged = false;
@@ -266,7 +266,7 @@
     var title = document.createElement('div');
     title.textContent = tr('Same routine as yesterday?');
     title.style.cssText = 'font-size:16px;font-weight:800;margin-bottom:8px;';
-    /* réplica del banner azul REAL del Journal (pedido por Gerhard: que el
+    /* réplica del banner azul REAL del Journal (pedido por el fundador: que el
        usuario vea el botón tal cual lo va a encontrar) */
     var demo = document.createElement('div');
     demo.textContent = tr('Same routine as yesterday?') + ' ' + tr('Save time');
@@ -288,7 +288,7 @@
     document.body.appendChild(wrap);
   }
   /* ---------- imagen de la barra con el Diario en la pantalla de CD ---- */
-  /* Pedido de Gerhard (3 ago 00:15): en la pantalla del onboarding del botón
+  /* Pedido del fundador (3 ago 00:15): en la pantalla del onboarding del botón
      azul (que CD ya trae en origen), bajo la frase del Diario, enseñar la
      imagen EXACTA de la barra inferior con la pestaña del Diario encendida
      y decir que es esa sección. Capa aditiva hasta que CD lo traiga. */

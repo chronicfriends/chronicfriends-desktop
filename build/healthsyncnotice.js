@@ -23,7 +23,7 @@
    with day-theme tokens (.hsn-* in healthsync.css). No logic is duplicated —
    both go through CFHealthSyncTodayCard; the `variant` only swaps class names.
 
-   BARRIDO25 §2 (Gerhard, 25 Aug 2026) — THE HOME CARD IS ALWAYS THERE.
+   BARRIDO25 §2 (the founder, 25 Aug 2026) — THE HOME CARD IS ALWAYS THERE.
    It used to vanish whenever Health Sync was not connected, and that is why
    the step tournament was unreachable for everyone who had never connected a
    health app. On the day-mode Home now:

@@ -1,7 +1,7 @@
 (function(){/* ===================================================================
    COOP — the «Together» layer of the comfort rooms (normal + flare)
    ------------------------------------------------------------------
-   CICLO 1.0.7 (Gerhard, 25 Sep 2026) — REAL, OR NOT AT ALL.
+   CICLO 1.0.7 (the founder, 25 Sep 2026) — REAL, OR NOT AT ALL.
    Doing a room at the same time as a friend, and SEEING that they are
    there. Nothing is synchronised — not the music, not the breathing:
    each person does the room on their own phone, and what travels

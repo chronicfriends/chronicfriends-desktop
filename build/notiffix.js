@@ -3,7 +3,7 @@
    ONE tap, the same component everywhere the app used to say only
    «Notifications are blocked, so no reminder can reach you.»
 
-   Gerhard, watching new members: without the phone's notification
+   The founder, watching new members: without the phone's notification
    permission NEITHER the journal reminder NOR the medication alerts can
    arrive — and the app said so without offering any way to fix it. People
    do not know how to reach the phone's Settings; they tapped «Continue»

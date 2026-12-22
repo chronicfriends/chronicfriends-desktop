@@ -1444,7 +1444,7 @@ html[lang="ca"] .fr-title{font-size:15px;line-height:1.16;}
    =================================================================== */
 .ckf-ov{position:absolute;inset:0;border-radius:42px;overflow:hidden;z-index:145;display:flex;flex-direction:column;
   background:radial-gradient(130% 110% at 50% 0%,#0a9a48 0%,#04823b 52%,#036830 100%);animation:bdIn .22s ease;}
-/* 🔴 SAFE AREA (9 Sep 2026, Gerhard on 1.0.4 build 40 via TestFlight). The
+/* 🔴 SAFE AREA (9 Sep 2026, the founder on 1.0.4 build 40 via TestFlight). The
    flow is the first screen in the app that reaches the very top of the phone
    clean: .ckf-ov is inset:0, so it starts at y=0, where the phone draws its
    status bar. With 14 px of fixed air the counter «4 / 15» came out under the
@@ -1468,7 +1468,7 @@ html[lang="ca"] .fr-title{font-size:15px;line-height:1.16;}
 /* the counter says what is LEFT — discreet, never big, never red */
 .ckf-count{flex:none;font-size:12.5px;font-weight:800;color:rgba(214,245,205,.9);white-space:nowrap;
   font-variant-numeric:tabular-nums;overflow-wrap:normal;word-break:normal;}
-/* 🔴 THE QUESTION BAND HAS A FIXED HEIGHT (Gerhard, 7 Sep 2026): its content
+/* 🔴 THE QUESTION BAND HAS A FIXED HEIGHT (the founder, 7 Sep 2026): its content
    is centred inside, so the question sits in the SAME place on every screen —
    a question with two options and one with five must not move the text. Same
    air above the block as below, and generous side margins: 38 screens in a
@@ -1576,7 +1576,7 @@ html[lang="ca"] .fr-title{font-size:15px;line-height:1.16;}
    for a shorter phone or a language that wraps twice — a question
    nobody can reach would be far worse than a scroll nobody needs.
    A screen with few questions used to pin its card to the top and leave
-   half a screen empty above the button (Gerhard, 9 Sep: «leave more room at
+   half a screen empty above the button (the founder, 9 Sep: «leave more room at
    the top and centre it more»), so the leftover room is now split above and
    below the cards.
    🪤 `safe center`, never bare `center`: in a scroll container a normal

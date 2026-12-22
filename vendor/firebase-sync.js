@@ -100,7 +100,7 @@
        a las cajas más viejas, que se llaman con guion. Consecuencia: el DIARIO, el
        registro de comidas, el peso/altura/edad/años y las citas NUNCA salían del
        teléfono — al entrar con la misma cuenta en otro móvil aparecían vacíos.
-       Lo reportó Gerhard el 16 sep probando la app en sus dos iPhones.
+       Lo reportó el fundador el 16 sep probando la app en sus dos iPhones.
        🪤 Por qué no se vio en dos meses: 'cf_unified_journal_v1' SÍ está en la lista
        y suena a «diario unificado»… pero es el INTERRUPTOR de esa función
        (design/unifiedjournal.jsx:31), no los datos. Al verificar la Fase 3 en el
@@ -110,7 +110,7 @@
        técnica del aparato, no un dato del usuario. */
     'cf-checkins', 'cf-foodlog', 'cf-profile', 'cf-appointments',
 
-    /* 🔴 FB21, segunda tanda (16 sep 2026, con el «sí» de Gerhard) — SEGURIDAD Y
+    /* 🔴 FB21, segunda tanda (16 sep 2026, con el «sí» del fundador) — SEGURIDAD Y
        CONSENTIMIENTOS. Que la lista de gente bloqueada no viajara era el peor de
        los dos: al cambiar de móvil se perdía y esa persona volvía a poder
        escribirte. Los consentimientos, además, son la prueba de lo que el usuario
@@ -124,7 +124,7 @@
     'cf_blocked_v1', 'cf_muted_content_v1', 'cf_consent_v1', 'cf_health_consent_v1',
     'cf_age_verified_v1',
 
-    /* 🙋 AUDIT1 §16 (8 nov 2026 · decisión 14 de Gerhard del 5 nov · M53) — EL PERMISO DE LOS CORREOS: la casilla
+    /* 🙋 AUDIT1 §16 (8 nov 2026 · decisión 14 del fundador del 5 nov · M53) — EL PERMISO DE LOS CORREOS: la casilla
        SIN marcar de «Create account» y el interruptor de Ajustes (apagado de inicio) guardan aquí
        { optIn, ts, source }. Viaja como los demás consentimientos: es la prueba de lo que la persona eligió, la sigue
        en otro móvil y la lee el motor de correos (functions/mail-seq.js · conPermiso, y tools/campana-resena.mjs):
@@ -177,7 +177,7 @@
      también las de OTRA cuenta usada en ese teléfono a la nube de la que estaba dentro, pisando su
      caja; y cada caja subía con `key` = la clave entera, o sea con el correo dentro. Barrido de
      Firestore del 2 nov: 438 cajas con un correo en `key` (61 cuentas) y 61 de ellas de OTRA cuenta
-     (8 cuentas de pruebas de Gerhard, ningún usuario de fuera). Ahora:
+     (8 cuentas de pruebas del fundador, ningún usuario de fuera). Ahora:
        · solo se sube lo del espacio de la cuenta de dentro (mine);
        · en la nube va `key` = la caja sola ('cf_x'): el parche CFNS la lleva al espacio de cada cuenta;
        · al bajar, una caja con el espacio de OTRA cuenta no se aplica y se repone la propia. */
@@ -874,7 +874,7 @@
     return vuelta();
   }
 
-  /* AUDIT1 §15 (8 nov 2026 · decisión 10 de Gerhard) — ¿queda en este aparato algo de ESTA cuenta que la nube
+  /* AUDIT1 §15 (8 nov 2026 · decisión 10 del fundador) — ¿queda en este aparato algo de ESTA cuenta que la nube
      aún no tiene? Cuenta con el MISMO criterio que queueDirty (lo que se volvería a subir: una caja con otra
      huella que su base, una caja sin huella, y una caja que la app borró aquí y la nube todavía tiene) y suma
      lo que está en cola, subiendo o esperando otra vuelta. Solo MIRA: no cambia nada ni sube nada.
