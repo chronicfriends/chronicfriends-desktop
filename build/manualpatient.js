@@ -288,7 +288,9 @@ function cfManualPatient() {
           tr('Rate <strong>pain</strong> and <strong>energy</strong> from 0 to 10.'),
           tr('Tap the chips for sleep, food, hydration, stress and symptoms.'),
           tr('Log any <strong>flare symptoms</strong> and <strong>substances</strong> — more than one is fine.'),
-          tr('Finish with your <strong>mindset</strong> — the entry is already saved.')] },
+          tr('Finish with your <strong>mindset</strong> — the entry is already saved.')],
+        /* HON1 (25 Dec 2026) — i18nmanual2026aw */
+        tip: tr('A question without an answer shows <strong>—</strong> and is never counted: not in your charts, not on your <strong>Flare Radar</strong>, not in the report for your doctor, where every average says how many days it comes from. No pain at all today? Tap 0: that is an answer too.') },
 
       { title: tr('Charts & a doctor-ready PDF'),
         where: [tr('Journal'), tr('Analytics')],

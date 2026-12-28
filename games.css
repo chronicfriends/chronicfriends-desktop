@@ -215,6 +215,7 @@
 @media (prefers-reduced-motion: reduce){.gm-confetti i{animation:none;display:none;}}
 /* landscape play */
 .gm-landframe{position:absolute;inset:0;z-index:3;}
+[dir="rtl"] .gm-back svg{transform:scaleX(-1);}   /* RTL1 (25 Dec 2026) */
 .gm-landrot{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(90deg);display:flex;flex-direction:column;overflow:hidden;}
 .gm-landrot .gm-head{padding:10px 16px 4px;}
 .gm-landrot .gm-hud{padding:0 16px 4px;}
