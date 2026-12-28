@@ -1,18 +1,18 @@
 {
   "web": {
-    "version": "2026-11-11-1908",
-    "file": "webapp-2026-11-11-1908.zip",
-    "size": 12959953,
-    "md5": "52c6e78dd98c68d663441448bbc605ec",
+    "version": "2026-12-25-1410",
+    "file": "webapp-2026-12-25-1410.zip",
+    "size": 13195272,
+    "md5": "bcf35d95a374bf56ea77104752544081",
     "minNative": "1.0.8"
   },
   "native": {
     "ios": {
-      "latest": "1.0.8"
+      "latest": "1.0.10"
     },
     "android": {
       "latest": "1.0.9"
     }
   },
-  "published": "2026-11-11 19:16"
+  "published": "2026-12-28 16:31"
 }
