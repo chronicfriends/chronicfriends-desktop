@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "2026-12-25-1410",
-    "file": "webapp-2026-12-25-1410.zip",
-    "size": 13195272,
-    "md5": "bcf35d95a374bf56ea77104752544081",
+    "version": "2026-12-29-1539",
+    "file": "webapp-2026-12-29-1539.zip",
+    "size": 11807196,
+    "md5": "44386f6c7aa1b310dcff0bbecb4ebd45",
     "minNative": "1.0.8"
   },
   "native": {
@@ -11,8 +11,8 @@
       "latest": "1.0.10"
     },
     "android": {
-      "latest": "1.0.9"
+      "latest": "1.0.11"
     }
   },
-  "published": "2026-12-28 16:31"
+  "published": "2026-12-29 16:04"
 }
