@@ -77,8 +77,19 @@
     } catch (e) { return ''; }
   }
 
+  /* 25 dic 2026 (RoadMap BOOT3): al empaquetar, las pantallas van juntas en paquetes/app-N.js (tools/arranque-rapido.mjs).
+     CF_PAQUETES dice en qué línea empieza cada una: el fallo se apunta con su fichero y su línea de verdad. */
+  function deVerdad(d) {
+    try {
+      var P = window.CF_PAQUETES && window.CF_PAQUETES[d.file], l = +d.line, i;
+      if (P && l) for (i = P.length - 1; i >= 0; i--) if (l >= P[i][0]) { d.file = limpio(P[i][1], 60); d.line = String(l - P[i][0] + 1); break; }
+    } catch (e) {}
+    return d;
+  }
+
   function mandar(kind, d) {
     try {
+      d = deVerdad(d);
       if (cuenta[kind] !== undefined) cuenta[kind]++;
       var clave = kind + '|' + d.type + '|' + d.file + '|' + d.line + '|' + d.col + '|' + (d.comp || '');
       if (vistos[clave] || enviados >= TOPE) return;
@@ -96,6 +107,8 @@
     try {
       if (!ev) return;
       var s = sitio(ev.error);
+      /* un fallo al cargar un paquete se vuelve a lanzar desde index.html (cfFallo): el sitio bueno es el de la pila */
+      if (ev.error && !/\.js$/.test(fichero(ev.filename)) && s.file !== '?') { mandar('error', { type: tipo(ev.error), file: s.file, line: s.line, col: s.col }); return; }
       mandar('error', {
         /* «muted»: el navegador lo esconde (script de otro origen): no trae ni tipo ni sitio */
         type: ev.error ? tipo(ev.error) : (ev.filename ? 'Error' : 'muted'),
