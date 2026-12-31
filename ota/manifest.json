@@ -8,11 +8,11 @@
   },
   "native": {
     "ios": {
-      "latest": "1.0.10"
+      "latest": "1.0.11"
     },
     "android": {
       "latest": "1.0.11"
     }
   },
-  "published": "2026-12-29 16:04"
+  "published": "2026-12-31 18:36"
 }
