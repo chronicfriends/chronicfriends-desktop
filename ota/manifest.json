@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "2026-12-29-1539",
-    "file": "webapp-2026-12-29-1539.zip",
-    "size": 11807196,
-    "md5": "44386f6c7aa1b310dcff0bbecb4ebd45",
+    "version": "2027-01-01-2326",
+    "file": "webapp-2027-01-01-2326.zip",
+    "size": 11809068,
+    "md5": "148766afda5af0c37d647601c7f2cb7c",
     "minNative": "1.0.8"
   },
   "native": {
@@ -14,5 +14,5 @@
       "latest": "1.0.11"
     }
   },
-  "published": "2026-12-31 18:36"
+  "published": "2027-01-02 00:25"
 }
