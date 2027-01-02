@@ -2,7 +2,7 @@
    Estrategia: red primero, caché como respaldo (la app siempre fresca;
    sin red, sirve la última copia). La versión la sella deploy-desktop.sh
    con el WEBAPP_VERSION del paquete → cada deploy invalida la caché vieja. */
-var CACHE = 'cf-web-2027-01-01-2326';
+var CACHE = 'cf-web-2027-01-02-0058';
 
 self.addEventListener('install', function () { self.skipWaiting(); });
 
